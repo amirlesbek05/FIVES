@@ -176,7 +176,7 @@ alter table applications  add column if not exists cover_letter    text;
 alter table applications  add column if not exists tailored        jsonb;                -- tailored resume suggestions
 
 -- ============ CHATS (Ask FIVES history) ============
--- Each conversation with FIVES, so you can reopen past chats (like ChatGPT / Claude).
+
 create table if not exists chats (
   id          uuid primary key default gen_random_uuid(),
   user_id     uuid not null default '00000000-0000-0000-0000-000000000001',
